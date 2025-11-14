@@ -1,0 +1,35 @@
+
+
+
+:root {
+    --red: #e52634;
+    --drop-shadow: #e7e7e7;
+
+}
+
+.search_bar {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.search_bar img {
+    max-width: 3rem;
+}
+
+.produkter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.produkt {
+    box-shadow: 1px 2px 5px 5px var(--drop-shadow);
+    border-radius: 2rem;
+}
+
+
+.menu-list {
+    display: flex;
+    
+}
