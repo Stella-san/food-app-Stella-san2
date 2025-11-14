@@ -70,7 +70,6 @@ function App() {
 
       </main>
 
-
       <footer className='menu-list'>
         <ul className='menu-left'>
           <li>
